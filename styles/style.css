@@ -1,0 +1,305 @@
+/* Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+    padding-top: 70px;
+}
+
+/* Slider sebagai background */
+.header .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.header .slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Menu Utama */
+.logo-sport {
+    height: 50px;
+    margin-right: 15px;
+    margin-left: 10px;
+}
+
+.menu {
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+/* Struktur Navbar Ala ROLEX */
+.menu-left,
+.menu-center,
+.menu-right {
+    display: flex;
+    align-items: center;
+}
+
+.menu-center {
+    margin-left: -110px;
+    flex-grow: 1;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-right {
+    gap: 15px;
+}
+
+.menu a {
+    color: #000000;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background-color: #91B939;
+}
+
+/* Slideer Container */
+.slider {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Semua slide sejajar horizontal */
+.slider .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    animation: gantiSlide 28s infinite ease-in-out;
+    opacity: 0;
+}
+
+.slider .slide:nth-child(1) {animation-delay: 0s;}
+.slider .slide:nth-child(2) {animation-delay: 4s;}
+.slider .slide:nth-child(3) {animation-delay: 8s;}
+.slider .slide:nth-child(4) {animation-delay: 12s;}
+.slider .slide:nth-child(5) {animation-delay: 16s;}
+.slider .slide:nth-child(6) {animation-delay: 20s;}
+.slider .slide:nth-child(7) {animation-delay: 24s;}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Animasi Fade */
+@keyframes gantiSlide {
+    0% { opacity: 0; }
+    5% { opacity: 1; }
+    20% { opacity: 1; }
+    25% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+/* Dropdown di menu utama */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    color: #000000;
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.dropbtn:hover {
+    background-color: #91B939;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #c2e772;
+    min-width: 150px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.3);
+    z-index: 5;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #91B939;
+}
+
+/* Saat hover di profil, tampilkan dropdown */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Tombol Garis 3 */
+.menu-icon {
+    position: absolute;
+    right: 20px;
+    color: #000000;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 100;
+}
+
+/* Panel Samping */
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: -3px 0 6px #91B939;
+    padding-top: 70px;
+    transition: right 0.3s ease;
+    z-index: 99;
+}
+
+/* Saat Toggle aktif, tampilkan panel */
+#toggle-menu:checked ~ .side-menu {
+    right: 0;
+}
+
+/* Isi Panel */
+.side-menu a {
+    background-color: #c2e772;
+    display: block;
+    padding: 5px 42%;
+    color: rgba(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+dropdown-label {
+    display: block;
+    padding: 15px 40%;
+    color: rgba(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.dropdown-label:hover {
+    background-color: #91B939;
+}
+
+/* Submenu di panel */
+.submenu {
+    display: none;
+    background-color: #c2e772;
+}
+
+.submenu a {
+    padding-left: 40px;
+    font-size: 15px;
+}
+
+/* Saat checkbox aktif, tampilkan submenu */
+.dropdown-group input:checked ~ .submenu {
+    display: block;
+}
+
+/* Konten Utama */
+.konten {
+  background-color: #ffffff;
+  min-height: 250px;
+  margin-left: 35px;
+}
+
+/* Footer */
+.footer {
+  color: black;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ===================== */
+/*   BAGIAN PRODUK UQ    */
+/* ===================== */
+
+.produk-section {
+  padding: 20px;
+  background-color: #fff;
+}
+
+.produk-section h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.produk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.produk-card {
+  background: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.produk-card:hover {
+  background: #eaeaea;
+  transform: translateY(-3px);
+}
+
+.produk-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.produk-card h3 {
+  margin: 10px 0 5px 0;
+  font-size: 16px;
+  color: #000000;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.harga {
+  color: #000000;
+  font-size: 14px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 993px) {
+  .menu-center {
+    gap: 15px;
+  }
+  .produk-card img {
+    height: 220px;
+  }
+}
